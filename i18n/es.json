@@ -19,24 +19,24 @@
     "preview_label": "Lienzo (área de exportación)",
     "download_dark": "Descargar PNG — oscuro",
     "download_light": "Descargar PNG — claro",
-    "canvas_role": "Desarrollador Backend Senior",
-    "canvas_stack": "NestJS · Node.js · PostgreSQL · TypeScript",
+    "canvas_role": "Desarrollador de Software",
+    "canvas_stack": "TypeScript · Node.js · Angular · PostgreSQL",
     "canvas_location": "Paraná, Argentina · Remoto",
-    "canvas_aria": "Banner para LinkedIn: Joaquín Noguera Velázquez, desarrollador backend senior"
+    "canvas_aria": "Banner para LinkedIn: Joaquín Noguera Velázquez, desarrollador de software"
   },
   "hero": {
     "badge": "Disponible ya · Remoto (UTC-3)",
     "intro": "Más de 6 años de experiencia profesional, trabajando con equipos de EE. UU. Mi último rol fue en Blackthorn.io, en sistemas de pagos y eventos. Mi fuerte es el backend y me muevo por el resto del stack cuando la funcionalidad lo pide.",
     "cta_contact": "Contactarme",
     "cta_cv": "Ver CV",
-    "role": "Desarrollador Backend Senior · Node.js\u00a0/\u00a0NestJS"
+    "role": "Desarrollador de Software"
   },
   "about": {
     "label": "// sobre-mi",
     "title": "Sobre mí",
     "filename": "LEEME.md",
-    "p1": "Tengo más de seis años de experiencia profesional. Entre 2022 y 2026 trabajé en Blackthorn.io con el backend como base: NestJS, PostgreSQL, MongoDB, Redis. El día a día eran pagos y eventos: mantener la estabilidad del flujo, detectar regresiones y actuar antes de que los problemas escalaran.",
-    "p2": "Donde tengo mayor solidez es en el backend; no obstante, en ese rol participé en lo necesario para cada entrega: primero APIs y datos, y también Angular o el resto del stack cuando el ticket lo requería. También colaboré con producto o soporte cuando había incidencias en producción, optimicé consultas lentas y refactoricé para que quien continuara el código no perdiera tiempo.",
+    "p1": "Tengo más de 6 años de experiencia profesional, trabajando en remoto con equipos de Estados Unidos. En Blackthorn.io (2022–2026) ayudé a construir una plataforma de eventos integrada con Salesforce y trabajé en sistemas de pagos. En el backend trabajé con Node.js, NestJS, Express, TypeScript, PostgreSQL, MongoDB y Redis.",
+    "p2": "Donde más aporto es cerca de producción: rastreando una consulta lenta, haciendo más robusto un flujo de pagos o refactorizando para que quien abra el archivo después no tenga que adivinar. Cuando una funcionalidad lo necesita, trabajo en todo el stack (Angular, Salesforce, Azure).",
     "p3": "Por mi cuenta, como estudio personal, uso agentes de IA y creo skills propias para ver dónde pueden reducir el trabajo repetitivo del desarrollo.",
     "learning_label": "También exploro",
     "learning_tags": {
@@ -51,7 +51,7 @@
     "subtitle": "Construyendo software de impacto en pagos, cloud y sistemas empresariales",
     "roles": [
       {
-        "title": "Desarrollador de Software",
+        "title": "Desarrollador de Software (Backend)",
         "company": "Blackthorn.io",
         "period": "Abr 2022 — Nov 2026",
         "location": "Estados Unidos (Remoto)",
@@ -67,13 +67,21 @@
         ]
       },
       {
-        "title": "Desarrollador Salesforce e Integraciones Azure",
+        "title": "Desarrollador Salesforce",
         "company": "Folder IT",
-        "period": "Mar 2021 — Abr 2022",
+        "period": "Ago 2021 — Abr 2022",
         "location": "Santa Fe, Argentina",
         "bullets": [
-          "Desarrollé flujos de integración empresarial en Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), conectando Salesforce con Dynamics 365 y otros sistemas, con monitoreo de extremo a extremo mediante Serverless360",
           "Brindé soporte de Salesforce CPQ en sistemas de producción de clientes: resolví errores persistentes y monitoreé trigger handlers, batch jobs y procesos schedulable para mantener la estabilidad operativa"
+        ]
+      },
+      {
+        "title": "Desarrollador de Integraciones en Azure",
+        "company": "Folder IT",
+        "period": "Mar 2021 — Jul 2021",
+        "location": "Santa Fe, Argentina",
+        "bullets": [
+          "Desarrollé flujos de integración empresarial en Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), conectando Salesforce con Dynamics 365 y otros sistemas, con monitoreo de extremo a extremo mediante Serverless360"
         ]
       },
       {
@@ -106,12 +114,12 @@
       {
         "icon": "fas fa-cloud",
         "title": "Cloud y DevOps",
-        "items": ["Azure", "Salesforce", "Docker", "Git", "GitHub", "CI/CD"]
+        "items": ["Azure (Functions, Logic Apps, API Management)", "Salesforce (Apex, Lightning Web Components, SOQL, CPQ)", "Docker", "Git", "GitHub", "CI/CD"]
       },
       {
         "icon": "fas fa-database",
         "title": "Bases de Datos",
-        "items": ["PostgreSQL", "MongoDB", "Redis", "SQL"]
+        "items": ["PostgreSQL", "MongoDB", "Mongoose", "Redis", "SQL"]
       }
     ]
   },
@@ -182,7 +190,7 @@
     "label": "// contacto",
     "title": "Contacto",
     "subtitle": "Exploremos juntos nuevas oportunidades",
-    "intro": "Estoy disponible ya para roles backend remotos (Node.js / NestJS), como contractor o a través de un EOR, con disponibilidad horaria completa desde UTC-3. Mis vías de contacto son el email y LinkedIn.",
+    "intro": "Estoy disponible ya para roles remotos, como contractor o a través de un EOR, con disponibilidad horaria completa desde UTC-3. Mis vías de contacto son el email y LinkedIn.",
     "email_title": "Email",
     "linkedin_label": "Joaquín Noguera",
     "github_label": "joaquinnv",
@@ -195,8 +203,8 @@
   },
   "cv": {
     "title": "Joaquín Noguera Velázquez",
-    "subtitle": "Desarrollador Backend Senior (Node.js / NestJS)",
-    "summary": "Desarrollador backend senior con más de 6 años de experiencia profesional, trabajando con equipos de EE. UU. En Blackthorn.io trabajé en sistemas de pagos y eventos con NestJS, TypeScript, PostgreSQL, MongoDB y Redis, con foco en rendimiento y estabilidad en producción. Con versatilidad en todo el stack, desde Angular hasta integraciones con Salesforce y Azure.",
+    "subtitle": "Desarrollador de Software",
+    "summary": "Desarrollador de software con más de 6 años de experiencia profesional, trabajando en remoto con equipos de Estados Unidos. En Blackthorn.io ayudé a construir una plataforma de eventos integrada con Salesforce y trabajé en sistemas de pagos. En el backend trabajé con Node.js, NestJS, Express, TypeScript, PostgreSQL, MongoDB y Redis. Donde más aporto es cerca de producción: rastreando una consulta lenta, haciendo más robusto un flujo de pagos o refactorizando para que quien abra el archivo después no tenga que adivinar. Cuando una funcionalidad lo necesita, trabajo en todo el stack (Angular, Salesforce, Azure). Por mi cuenta, como estudio personal, uso agentes de IA y creo skills propias. Disponible ya para roles remotos, como contractor o a través de un EOR, desde UTC-3.",
     "print_btn": "Imprimir CV",
     "download_btn": "Descargar PDF",
     "download_ats_btn": "PDF a una columna (ATS)",
@@ -207,7 +215,8 @@
       "experience": "Experiencia",
       "education": "Educación",
       "skills": "Habilidades Técnicas",
-      "languages": "Idiomas"
+      "languages": "Idiomas",
+      "certifications": "Certificaciones"
     },
     "roles": [
       {
@@ -227,13 +236,21 @@
         ]
       },
       {
-        "title": "Desarrollador Salesforce e Integraciones Azure",
+        "title": "Desarrollador Salesforce",
         "company": "Folder IT",
-        "period": "Mar 2021 — Abr 2022",
+        "period": "Ago 2021 — Abr 2022",
         "location": "Santa Fe, Argentina",
         "bullets": [
-          "Desarrollé flujos de integración empresarial en Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), conectando Salesforce con Dynamics 365 y otros sistemas, con monitoreo de extremo a extremo mediante Serverless360",
           "Brindé soporte de Salesforce CPQ en sistemas de producción de clientes: resolví errores persistentes y monitoreé trigger handlers, batch jobs y procesos schedulable para mantener la estabilidad operativa"
+        ]
+      },
+      {
+        "title": "Desarrollador de Integraciones en Azure",
+        "company": "Folder IT",
+        "period": "Mar 2021 — Jul 2021",
+        "location": "Santa Fe, Argentina",
+        "bullets": [
+          "Desarrollé flujos de integración empresarial en Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), conectando Salesforce con Dynamics 365 y otros sistemas, con monitoreo de extremo a extremo mediante Serverless360"
         ]
       },
       {
@@ -245,6 +262,16 @@
           "Desarrollé una plataforma de recursos gráficos full-stack desde cero con Angular 9 y una API REST en Node.js/Express, convirtiendo mockups de Adobe XD en interfaces listas para producción (Bootstrap, Angular Material)",
           "Identifiqué y propuse mejoras arquitectónicas en porciones clave del código base"
         ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "PostgreSQL Bootcamp: Go From Beginner to Advanced (más de 60 horas)",
+        "detail": "Udemy · May 2024"
+      },
+      {
+        "name": "Apex Specialist, Data Integration Specialist, Lightning Web Components Specialist",
+        "detail": "Trailhead by Salesforce · 2021"
       }
     ],
     "education": [

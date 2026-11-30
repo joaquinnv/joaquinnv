@@ -39,17 +39,17 @@ function loadLang(lang) {
 }
 
 const CSS = `
-  @page { size: A4; margin: 10mm 15mm; }
+  @page { size: A4; margin: 8mm 14mm; }
   * { box-sizing: border-box; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 9.4pt; line-height: 1.3; color: #111; }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 9.2pt; line-height: 1.26; color: #111; }
   h1 { font-size: 20pt; margin: 0 0 1mm; letter-spacing: 0.2pt; }
   .headline { font-size: 11pt; font-weight: bold; margin: 0 0 2mm; }
   .contact { margin: 0 0 0.8mm; font-size: 9.2pt; }
   .contact a { color: #111; text-decoration: none; }
-  h2 { font-size: 10.6pt; text-transform: uppercase; letter-spacing: 0.6pt; margin: 3.8mm 0 1.5mm; padding-bottom: 0.6mm; border-bottom: 0.7pt solid #444; }
+  h2 { font-size: 10.6pt; text-transform: uppercase; letter-spacing: 0.6pt; margin: 2.8mm 0 1.3mm; padding-bottom: 0.6mm; border-bottom: 0.7pt solid #444; }
   p { margin: 0 0 1.2mm; }
-  .job { margin: 0 0 2.6mm; page-break-inside: avoid; }
+  .job { margin: 0 0 1.9mm; page-break-inside: avoid; }
   .job-title { margin: 0; }
   .job-dates { margin: 0 0 0.8mm; color: #333; }
   ul { margin: 0; padding-left: 4.6mm; }
@@ -84,6 +84,10 @@ function buildAtsHtml(lang) {
     .map((e) => `<p><strong>${esc(e.degree)}</strong>, ${esc(e.school)} (${esc(e.period)})</p>`)
     .join('\n    ');
 
+  const certifications = cv.certifications
+    .map((c) => `<p><strong>${text(c.name)}</strong>, ${esc(c.detail)}</p>`)
+    .join('\n    ');
+
   const languages = cv.languages_list.map((l) => `${esc(l.name)}: ${esc(l.level)}`).join(' | ');
 
   const link = (o) => `<a href="${esc(o.href)}">${esc(o.text)}</a>`;
@@ -114,6 +118,9 @@ function buildAtsHtml(lang) {
 
   <h2>${esc(sectionTitles.education)}</h2>
   ${education}
+
+  <h2>${esc(sectionTitles.certifications)}</h2>
+  ${certifications}
 
   <h2>${esc(sectionTitles.languages)}</h2>
   <p>${languages}</p>

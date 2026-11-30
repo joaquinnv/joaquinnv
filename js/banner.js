@@ -9,7 +9,7 @@ import { initBannerParticles } from './particles.js';
 import { initCurrentPageNavLink, initMobileNav } from './utils.js';
 import { renderSiteNav } from './site-nav.js';
 
-const BANNER_CACHE_BUST = '20260322banner10';
+const BANNER_CACHE_BUST = '20261130a';
 const PNG_BY_THEME = {
   dark: {
     href: `assets/linkedin-banner.png?v=${BANNER_CACHE_BUST}`,

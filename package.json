@@ -1,7 +1,7 @@
 {
   "name": "joaquin-cv",
   "version": "1.0.0",
-  "description": "Interactive portfolio and CV for Joaquín Noguera Velázquez — Senior Backend Developer",
+  "description": "Interactive portfolio and CV for Joaquín Noguera Velázquez — Software Developer",
   "private": true,
   "scripts": {
     "serve": "npx serve@latest . -l 3000",
