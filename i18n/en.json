@@ -19,24 +19,24 @@
     "preview_label": "Canvas (export area)",
     "download_dark": "Download PNG — dark",
     "download_light": "Download PNG — light",
-    "canvas_role": "Senior Backend Developer",
-    "canvas_stack": "NestJS · Node.js · PostgreSQL · TypeScript",
+    "canvas_role": "Software Developer",
+    "canvas_stack": "TypeScript · Node.js · Angular · PostgreSQL",
     "canvas_location": "Paraná, Argentina · Remote",
-    "canvas_aria": "LinkedIn profile banner: Joaquín Noguera Velázquez, Senior Backend Developer"
+    "canvas_aria": "LinkedIn profile banner: Joaquín Noguera Velázquez, Software Developer"
   },
   "hero": {
     "badge": "Available now · Remote (UTC-3)",
     "intro": "6+ years of professional experience, working with US-based teams. Most recently at Blackthorn.io, on payment and event systems. Strongest in the backend, comfortable across the stack when a feature needs it.",
     "cta_contact": "Contact me",
     "cta_cv": "View CV",
-    "role": "Senior Backend Developer · Node.js\u00a0/\u00a0NestJS"
+    "role": "Software Developer"
   },
   "about": {
     "label": "// about-me",
     "title": "About Me",
     "filename": "README.md",
-    "p1": "I have 6+ years of professional experience. From 2022 to 2026 I worked at Blackthorn.io with the backend as my home base: NestJS services, PostgreSQL, MongoDB, Redis. Most days it was payments and events — keeping that flow steady, watching for regressions, and tightening things before they turned into fires.",
-    "p2": "Backend is where I'm strongest, but in that job I worked across whatever shipped the feature: APIs and data first, and Angular or the rest of the stack when that's what the ticket needed. I still like being with product or support when production acts up, chasing a slow query, or refactoring so the next person who opens the file isn't guessing.",
+    "p1": "I have 6+ years of professional experience, working remotely with US-based teams. At Blackthorn.io (2022–2026) I helped build an event platform integrated with Salesforce and worked on payment systems. On the backend I worked with Node.js, NestJS, Express, TypeScript, PostgreSQL, MongoDB and Redis.",
+    "p2": "I do my best work close to production: chasing a slow query, hardening a payment flow, or refactoring so the next person who opens the file isn't guessing. When a feature needs it, I work across the stack (Angular, Salesforce, Azure).",
     "p3": "On my own time, as self-study, I use AI agents and build my own agent skills to see where they can cut repetitive work out of day-to-day engineering.",
     "learning_label": "On the side I'm exploring",
     "learning_tags": {
@@ -51,7 +51,7 @@
     "subtitle": "Building impactful software across payments, cloud, and enterprise systems",
     "roles": [
       {
-        "title": "Software Developer",
+        "title": "Software Developer (Backend)",
         "company": "Blackthorn.io",
         "period": "Apr 2022 — Nov 2026",
         "location": "United States (Remote)",
@@ -67,13 +67,21 @@
         ]
       },
       {
-        "title": "Salesforce & Azure Integration Developer",
+        "title": "Salesforce Developer",
         "company": "Folder IT",
-        "period": "Mar 2021 — Apr 2022",
+        "period": "Aug 2021 — Apr 2022",
         "location": "Santa Fe, Argentina",
         "bullets": [
-          "Built enterprise integration flows on Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), connecting Salesforce with Dynamics 365 and other systems, with end-to-end monitoring via Serverless360",
           "Provided Salesforce CPQ support in client production systems: fixed long-standing bugs and monitored trigger handlers, batch jobs and schedulable processes to keep operations stable"
+        ]
+      },
+      {
+        "title": "Azure Integration Developer",
+        "company": "Folder IT",
+        "period": "Mar 2021 — Jul 2021",
+        "location": "Santa Fe, Argentina",
+        "bullets": [
+          "Built enterprise integration flows on Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), connecting Salesforce with Dynamics 365 and other systems, with end-to-end monitoring via Serverless360"
         ]
       },
       {
@@ -106,12 +114,12 @@
       {
         "icon": "fas fa-cloud",
         "title": "Cloud & DevOps",
-        "items": ["Azure", "Salesforce", "Docker", "Git", "GitHub", "CI/CD"]
+        "items": ["Azure (Functions, Logic Apps, API Management)", "Salesforce (Apex, Lightning Web Components, SOQL, CPQ)", "Docker", "Git", "GitHub", "CI/CD"]
       },
       {
         "icon": "fas fa-database",
         "title": "Databases",
-        "items": ["PostgreSQL", "MongoDB", "Redis", "SQL"]
+        "items": ["PostgreSQL", "MongoDB", "Mongoose", "Redis", "SQL"]
       }
     ]
   },
@@ -182,7 +190,7 @@
     "label": "// get-in-touch",
     "title": "Contact",
     "subtitle": "Let's build something great together",
-    "intro": "I'm available now for remote backend roles (Node.js / NestJS), as a contractor or through an EOR, with full schedule availability from UTC-3. Email and LinkedIn both work.",
+    "intro": "I'm available now for remote roles, as a contractor or through an EOR, with full schedule availability from UTC-3. Email and LinkedIn both work.",
     "email_title": "Email",
     "linkedin_label": "Joaquín Noguera",
     "github_label": "joaquinnv",
@@ -195,8 +203,8 @@
   },
   "cv": {
     "title": "Joaquín Noguera Velázquez",
-    "subtitle": "Senior Backend Developer (Node.js / NestJS)",
-    "summary": "Senior Backend Developer with 6+ years of professional experience, working with US-based teams. At Blackthorn.io I worked on payment and event systems with NestJS, TypeScript, PostgreSQL, MongoDB and Redis, with a focus on performance and production reliability. Comfortable across the stack, from Angular to Salesforce and Azure integrations.",
+    "subtitle": "Software Developer",
+    "summary": "Software developer with 6+ years of professional experience, working remotely with US-based teams. At Blackthorn.io I helped build an event platform integrated with Salesforce and worked on payment systems. On the backend I worked with Node.js, NestJS, Express, TypeScript, PostgreSQL, MongoDB and Redis. I do my best work close to production: chasing a slow query, hardening a payment flow, or refactoring so the next person who opens the file isn't guessing. When a feature needs it, I work across the stack (Angular, Salesforce, Azure). On my own time, as self-study, I use AI agents and build my own agent skills. Available now for remote roles, as a contractor or through an EOR, from UTC-3.",
     "print_btn": "Print CV",
     "download_btn": "Download PDF",
     "download_ats_btn": "One-column PDF (ATS)",
@@ -207,7 +215,8 @@
       "experience": "Experience",
       "education": "Education",
       "skills": "Technical Skills",
-      "languages": "Languages"
+      "languages": "Languages",
+      "certifications": "Certifications"
     },
     "roles": [
       {
@@ -227,13 +236,21 @@
         ]
       },
       {
-        "title": "Salesforce & Azure Integration Developer",
+        "title": "Salesforce Developer",
         "company": "Folder IT",
-        "period": "Mar 2021 — Apr 2022",
+        "period": "Aug 2021 — Apr 2022",
         "location": "Santa Fe, Argentina",
         "bullets": [
-          "Built enterprise integration flows on Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), connecting Salesforce with Dynamics 365 and other systems, with end-to-end monitoring via Serverless360",
           "Provided Salesforce CPQ support in client production systems: fixed long-standing bugs and monitored trigger handlers, batch jobs and schedulable processes to keep operations stable"
+        ]
+      },
+      {
+        "title": "Azure Integration Developer",
+        "company": "Folder IT",
+        "period": "Mar 2021 — Jul 2021",
+        "location": "Santa Fe, Argentina",
+        "bullets": [
+          "Built enterprise integration flows on Azure (Logic Apps, Function Apps, Service Bus, Data Factory, Data Lake), connecting Salesforce with Dynamics 365 and other systems, with end-to-end monitoring via Serverless360"
         ]
       },
       {
@@ -245,6 +262,16 @@
           "Built a full-stack graphic resources platform from scratch with an Angular 9 frontend and a Node.js/Express REST API, turning Adobe XD mockups into production-ready interfaces (Bootstrap, Angular Material)",
           "Identified and proposed architectural improvements to key portions of the codebase"
         ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "PostgreSQL Bootcamp: Go From Beginner to Advanced (60+ hours)",
+        "detail": "Udemy · May 2024"
+      },
+      {
+        "name": "Apex Specialist, Data Integration Specialist, Lightning Web Components Specialist",
+        "detail": "Trailhead by Salesforce · 2021"
       }
     ],
     "education": [
